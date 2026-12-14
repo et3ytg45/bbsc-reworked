@@ -1,4 +1,15 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.3
+Date: 2026-12-14
+  Changes:
+    - Reworked fork by et3ytg45
+    - Restored 2.0 asteroid crushing recipes:
+      - Normal crushing returned-chunk probability restored from 30% to 20%
+      - Advanced crushing returned-chunk probability restored from 10% to 5%
+      - Removed lossy-catalyst markings so productivity affects returned chunks again
+    - Legendary raw-material output per legendary asteroid chunk consumed now matches Factorio 2.0
+    - Updated mod title and README
+---------------------------------------------------------------------------------------------------
 Version: 1.0.2
 Date: 2026-06-23
   Changes:
