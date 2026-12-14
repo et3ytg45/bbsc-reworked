@@ -12,6 +12,32 @@ the original (`bring-back-space-casino`). Keep that in mind for existing saves.
 
 ---
 
+## How to report a bug (super easy)
+
+### Option 1 — Open a GitHub Issue (easiest)
+1. Click here: https://github.com/et3ytg45/bbsc-reworked/issues/new
+2. Give it a short title, for example: `Casino not working on 2.1.25`.
+3. In the big text box, tell us:
+   - Your Factorio version (for example `2.1.25` or `2.1.27`).
+   - Your BBSC Reworked version (for example `1.0.4`).
+   - What you did and what happened.
+   - What you expected to happen instead.
+   - A screenshot or the Factorio log if you can (optional).
+4. Click **Submit new issue**. That's it.
+
+You can also open the Issues tab directly from the repository page:
+https://github.com/et3ytg45/bbsc-reworked/issues
+
+### Option 2 — Send a Pull Request (if you already fixed something)
+1. Fork the repository: https://github.com/et3ytg45/bbsc-reworked/fork
+2. Make your fix in your fork.
+3. Open a Pull Request here: https://github.com/et3ytg45/bbsc-reworked/pulls
+4. In the description, briefly explain what you changed and why.
+
+Pull requests are just as welcome as issues — pick whichever is easier for you.
+
+---
+
 ## What this rework changes
 
 ### 1. Space casino restored
