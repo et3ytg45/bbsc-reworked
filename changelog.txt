@@ -8,6 +8,8 @@ Date: 2026-12-14
       - Advanced crushing returned-chunk probability restored from 10% to 5%
       - Removed lossy-catalyst markings so productivity affects returned chunks again
     - Legendary raw-material output per legendary asteroid chunk consumed now matches Factorio 2.0
+    - Changed internal mod name to bring-back-space-casino-reworked for independent mods.factorio.com publishing
+    - Updated mod author to et3ytg45
     - Updated mod title and README
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.2
