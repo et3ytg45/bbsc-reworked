@@ -1,28 +1,14 @@
-# Bring back space casino(Reworked)
+# BBSC Reworked
 
 > **⚠️ AI-GENERATED WARNING:** This fork was developed **100% by AI** — including its code, documentation, and this README. It has not been manually reviewed or play-tested by a human. Review and test it yourself before using it, especially with existing saves.
 
-Reworked fork maintained by [et3ytg45](https://github.com/et3ytg45), based on the original
-**Bring back space casino** v1.0.2 by Subject314159 (GNU GPLv3).
+Reworked fork of **Bring back space casino** maintained by [et3ytg45](https://github.com/et3ytg45), based on the original v1.0.2 by Subject314159 (GNU GPLv3).
 
-- GitHub: https://github.com/et3ytg45/Bring-back-space-casino-Reworked
+- GitHub: https://github.com/et3ytg45/bbsc-reworked
 - Original mod portal page: https://mods.factorio.com/mod/bring-back-space-casino
 
-The fork uses the unique internal mod name (`bring-back-space-casino-reworked`) so it can be
-published independently on mods.factorio.com (the original internal name
-`bring-back-space-casino` belongs to Subject314159). Keep that in mind for existing saves: this
-is a separate mod entry from the original.
-
-## Release package for mods.factorio.com
-
-The GitHub Release `v1.0.3` includes the upload-ready archive:
-
-```
-bring-back-space-casino-reworked_1.0.3.zip
-```
-
-Its root contains the required folder `bring-back-space-casino-reworked_1.0.3/` with `info.json`
-and all mod files inside. Upload that zip directly on mods.factorio.com as a new mod.
+The fork uses the shortened internal mod name (`bbsc-reworked`) and is a separate mod entry from
+the original (`bring-back-space-casino`). Keep that in mind for existing saves.
 
 ---
 
