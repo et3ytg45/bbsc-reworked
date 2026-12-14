@@ -1,0 +1,13 @@
+{
+  "name": "bring-back-space-casino",
+  "version": "1.0.2",
+  "title": "Bring back space casino(Reworked)",
+  "author": "Subject31415",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0",
+    "space-age",
+    "quality"
+  ],
+  "description": "Allow quality modules in asteroid reprocessing, bring back the original crusher recipes as it was in 2.0"
+}
