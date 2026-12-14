@@ -36,6 +36,42 @@ https://github.com/et3ytg45/bbsc-reworked/issues
 
 Pull requests are just as welcome as issues — pick whichever is easier for you.
 
+### Copy-paste bug report template (for humans and AI assistants)
+
+Copy the block below into the issue text box and fill in what you know. You do not need to fill in every line — the first four items are the most helpful.
+
+```markdown
+### Bug report
+
+- **Reported by:** Human / AI assistant (say which)
+- **Factorio version:** (example: 2.1.25 stable or 2.1.27 experimental)
+- **BBSC Reworked version:** (example: 1.0.4)
+- **Other mods enabled:** (list them, or "none")
+
+**What happened:**
+(Describe the problem in one or two sentences.)
+
+**Steps to reproduce:**
+1.
+2.
+3.
+
+**Expected result:**
+(What should have happened?)
+
+**Actual result:**
+(What happened instead?)
+
+**Error messages / log / screenshot:**
+(Paste any error text here, or attach a screenshot or `factorio-current.log`.)
+
+**Save file or blueprint (optional):**
+(Attach if it helps reproduce the issue.)
+
+**Extra notes:**
+(Anything else that might help, such as whether you are using quality modules in reprocessing or crushing crushers, your productivity research level, or whether another mod changes asteroid recipes.)
+```
+
 ---
 
 ## What this rework changes
