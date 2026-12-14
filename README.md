@@ -1,5 +1,7 @@
 # Bring back space casino(Reworked)
 
+> **⚠️ AI-GENERATED WARNING:** This fork was developed **100% by AI** — including its code, documentation, and this README. It has not been manually reviewed or play-tested by a human. Review and test it yourself before using it, especially with existing saves.
+
 Reworked fork maintained by [et3ytg45](https://github.com/et3ytg45), based on the original
 **Bring back space casino** v1.0.2 by Subject314159 (GNU GPLv3).
 
